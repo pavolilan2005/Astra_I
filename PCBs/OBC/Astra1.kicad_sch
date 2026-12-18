@@ -1620,7 +1620,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_02x25_Counter_Clockwise"
+		(symbol "Connector_Generic:Conn_02x25_Odd_Even"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1640,7 +1640,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_02x25_Counter_Clockwise"
+			(property "Value" "Conn_02x25_Odd_Even"
 				(at 1.27 -33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1672,7 +1672,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, double row, 02x25, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1705,7 +1705,7 @@
 					)
 				)
 			)
-			(symbol "Conn_02x25_Counter_Clockwise_1_1"
+			(symbol "Conn_02x25_Odd_Even_1_1"
 				(rectangle
 					(start -1.27 31.75)
 					(end 3.81 -31.75)
@@ -2286,7 +2286,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 27.94 0)
+					(at 7.62 30.48 180)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -2304,7 +2304,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 25.4 0)
+					(at -5.08 27.94 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -2322,7 +2322,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 22.86 0)
+					(at 7.62 27.94 180)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -2340,7 +2340,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 20.32 0)
+					(at -5.08 25.4 0)
 					(length 3.81)
 					(name "Pin_5"
 						(effects
@@ -2358,7 +2358,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 17.78 0)
+					(at 7.62 25.4 180)
 					(length 3.81)
 					(name "Pin_6"
 						(effects
@@ -2376,7 +2376,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 15.24 0)
+					(at -5.08 22.86 0)
 					(length 3.81)
 					(name "Pin_7"
 						(effects
@@ -2394,7 +2394,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 12.7 0)
+					(at 7.62 22.86 180)
 					(length 3.81)
 					(name "Pin_8"
 						(effects
@@ -2412,7 +2412,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 10.16 0)
+					(at -5.08 20.32 0)
 					(length 3.81)
 					(name "Pin_9"
 						(effects
@@ -2430,7 +2430,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 7.62 0)
+					(at 7.62 20.32 180)
 					(length 3.81)
 					(name "Pin_10"
 						(effects
@@ -2448,7 +2448,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 5.08 0)
+					(at -5.08 17.78 0)
 					(length 3.81)
 					(name "Pin_11"
 						(effects
@@ -2466,7 +2466,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at 7.62 17.78 180)
 					(length 3.81)
 					(name "Pin_12"
 						(effects
@@ -2484,7 +2484,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 15.24 0)
 					(length 3.81)
 					(name "Pin_13"
 						(effects
@@ -2502,7 +2502,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at 7.62 15.24 180)
 					(length 3.81)
 					(name "Pin_14"
 						(effects
@@ -2520,7 +2520,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 0)
+					(at -5.08 12.7 0)
 					(length 3.81)
 					(name "Pin_15"
 						(effects
@@ -2538,7 +2538,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -7.62 0)
+					(at 7.62 12.7 180)
 					(length 3.81)
 					(name "Pin_16"
 						(effects
@@ -2556,7 +2556,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -10.16 0)
+					(at -5.08 10.16 0)
 					(length 3.81)
 					(name "Pin_17"
 						(effects
@@ -2574,7 +2574,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -12.7 0)
+					(at 7.62 10.16 180)
 					(length 3.81)
 					(name "Pin_18"
 						(effects
@@ -2592,7 +2592,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -15.24 0)
+					(at -5.08 7.62 0)
 					(length 3.81)
 					(name "Pin_19"
 						(effects
@@ -2610,7 +2610,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -17.78 0)
+					(at 7.62 7.62 180)
 					(length 3.81)
 					(name "Pin_20"
 						(effects
@@ -2628,7 +2628,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -20.32 0)
+					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_21"
 						(effects
@@ -2646,7 +2646,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -22.86 0)
+					(at 7.62 5.08 180)
 					(length 3.81)
 					(name "Pin_22"
 						(effects
@@ -2664,7 +2664,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -25.4 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_23"
 						(effects
@@ -2682,7 +2682,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -27.94 0)
+					(at 7.62 2.54 180)
 					(length 3.81)
 					(name "Pin_24"
 						(effects
@@ -2700,7 +2700,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -30.48 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_25"
 						(effects
@@ -2718,7 +2718,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -30.48 180)
+					(at 7.62 0 180)
 					(length 3.81)
 					(name "Pin_26"
 						(effects
@@ -2736,7 +2736,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -27.94 180)
+					(at -5.08 -2.54 0)
 					(length 3.81)
 					(name "Pin_27"
 						(effects
@@ -2754,7 +2754,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -25.4 180)
+					(at 7.62 -2.54 180)
 					(length 3.81)
 					(name "Pin_28"
 						(effects
@@ -2772,7 +2772,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -22.86 180)
+					(at -5.08 -5.08 0)
 					(length 3.81)
 					(name "Pin_29"
 						(effects
@@ -2790,7 +2790,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -20.32 180)
+					(at 7.62 -5.08 180)
 					(length 3.81)
 					(name "Pin_30"
 						(effects
@@ -2808,7 +2808,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -17.78 180)
+					(at -5.08 -7.62 0)
 					(length 3.81)
 					(name "Pin_31"
 						(effects
@@ -2826,7 +2826,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -15.24 180)
+					(at 7.62 -7.62 180)
 					(length 3.81)
 					(name "Pin_32"
 						(effects
@@ -2844,7 +2844,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -12.7 180)
+					(at -5.08 -10.16 0)
 					(length 3.81)
 					(name "Pin_33"
 						(effects
@@ -2880,7 +2880,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -7.62 180)
+					(at -5.08 -12.7 0)
 					(length 3.81)
 					(name "Pin_35"
 						(effects
@@ -2898,7 +2898,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -5.08 180)
+					(at 7.62 -12.7 180)
 					(length 3.81)
 					(name "Pin_36"
 						(effects
@@ -2916,7 +2916,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 -2.54 180)
+					(at -5.08 -15.24 0)
 					(length 3.81)
 					(name "Pin_37"
 						(effects
@@ -2934,7 +2934,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 0 180)
+					(at 7.62 -15.24 180)
 					(length 3.81)
 					(name "Pin_38"
 						(effects
@@ -2952,7 +2952,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 2.54 180)
+					(at -5.08 -17.78 0)
 					(length 3.81)
 					(name "Pin_39"
 						(effects
@@ -2970,7 +2970,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 5.08 180)
+					(at 7.62 -17.78 180)
 					(length 3.81)
 					(name "Pin_40"
 						(effects
@@ -2988,7 +2988,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 7.62 180)
+					(at -5.08 -20.32 0)
 					(length 3.81)
 					(name "Pin_41"
 						(effects
@@ -3006,7 +3006,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 10.16 180)
+					(at 7.62 -20.32 180)
 					(length 3.81)
 					(name "Pin_42"
 						(effects
@@ -3024,7 +3024,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 12.7 180)
+					(at -5.08 -22.86 0)
 					(length 3.81)
 					(name "Pin_43"
 						(effects
@@ -3042,7 +3042,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 15.24 180)
+					(at 7.62 -22.86 180)
 					(length 3.81)
 					(name "Pin_44"
 						(effects
@@ -3060,7 +3060,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 17.78 180)
+					(at -5.08 -25.4 0)
 					(length 3.81)
 					(name "Pin_45"
 						(effects
@@ -3078,7 +3078,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 20.32 180)
+					(at 7.62 -25.4 180)
 					(length 3.81)
 					(name "Pin_46"
 						(effects
@@ -3096,7 +3096,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 22.86 180)
+					(at -5.08 -27.94 0)
 					(length 3.81)
 					(name "Pin_47"
 						(effects
@@ -3114,7 +3114,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 25.4 180)
+					(at 7.62 -27.94 180)
 					(length 3.81)
 					(name "Pin_48"
 						(effects
@@ -3132,7 +3132,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 27.94 180)
+					(at -5.08 -30.48 0)
 					(length 3.81)
 					(name "Pin_49"
 						(effects
@@ -3150,7 +3150,7 @@
 					)
 				)
 				(pin passive line
-					(at 7.62 30.48 180)
+					(at 7.62 -30.48 180)
 					(length 3.81)
 					(name "Pin_50"
 						(effects
@@ -8252,7 +8252,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 30.48) (xy 118.11 30.48)
+			(xy 114.3 30.48) (xy 118.11 30.48)
 		)
 		(stroke
 			(width 0)
@@ -8862,7 +8862,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 34.29) (xy 334.01 34.29)
+			(xy 332.74 34.29) (xy 334.01 34.29)
 		)
 		(stroke
 			(width 0)
@@ -10822,7 +10822,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 40.64) (xy 26.67 40.64)
+			(xy 25.4 40.64) (xy 26.67 40.64)
 		)
 		(stroke
 			(width 0)
@@ -12528,7 +12528,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 88.9 80.01 0)
 		(fields_autoplaced yes)
@@ -12540,7 +12540,7 @@
 		)
 		(uuid "019cf30e-2339-4e90-8584-89518689c86f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.3928 80.01 0)
+			(at 100.2309 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12552,7 +12552,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 81.28 50.8 180)
 		(fields_autoplaced yes)
@@ -12564,7 +12564,7 @@
 		)
 		(uuid "01c436f8-153c-44e8-abc8-e26a3e81f6d7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.7872 50.8 0)
+			(at 69.9491 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14208,7 +14208,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 218.44 77.47 180)
 		(fields_autoplaced yes)
@@ -14220,7 +14220,7 @@
 		)
 		(uuid "3059b5aa-faf6-4e3d-b2e2-73fe58271874")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 211.9472 77.47 0)
+			(at 207.1091 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14256,7 +14256,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 280.67 22.86 180)
 		(fields_autoplaced yes)
@@ -14268,7 +14268,7 @@
 		)
 		(uuid "30ab06c5-51d4-469d-8743-4e43da004450")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.1772 22.86 0)
+			(at 269.3391 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14592,9 +14592,9 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
-		(at 24.13 40.64 180)
+		(at 25.4 40.64 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14604,7 +14604,7 @@
 		)
 		(uuid "39479a06-b690-443c-80a6-ab01952ff3a7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 17.6372 40.64 0)
+			(at 14.0691 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16272,7 +16272,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 166.37 86.36 180)
 		(fields_autoplaced yes)
@@ -16284,7 +16284,7 @@
 		)
 		(uuid "66928ab5-6626-40a3-98ee-a0c67a0c76ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 159.8772 86.36 0)
+			(at 155.0391 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16416,19 +16416,19 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
-		(at 160.02 17.78 180)
+		(at 160.02 17.78 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "6ec22985-9153-4de4-af38-83822f3e08d6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 153.5272 17.78 0)
+			(at 171.3509 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16436,7 +16436,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -16464,7 +16464,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 163.83 50.8 180)
 		(fields_autoplaced yes)
@@ -16476,7 +16476,7 @@
 		)
 		(uuid "6f0a9288-d491-4cf7-b7a3-fbdc80d112ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 157.3372 50.8 0)
+			(at 152.4991 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16704,7 +16704,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 218.44 87.63 180)
 		(fields_autoplaced yes)
@@ -16716,7 +16716,7 @@
 		)
 		(uuid "788ee63d-b401-4b6b-a079-802a886cd437")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 211.9472 87.63 0)
+			(at 207.1091 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17160,7 +17160,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 280.67 58.42 180)
 		(fields_autoplaced yes)
@@ -17172,7 +17172,7 @@
 		)
 		(uuid "888ac3db-0bfd-4e7a-8ab3-244983580d5a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.1772 58.42 0)
+			(at 269.3391 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18552,7 +18552,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 66.04 77.47 180)
 		(fields_autoplaced yes)
@@ -18564,7 +18564,7 @@
 		)
 		(uuid "acc78016-bc8f-433e-b8fd-04aab4f04792")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.5472 77.47 0)
+			(at 54.7091 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19152,9 +19152,9 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
-		(at 330.2 34.29 180)
+		(at 332.74 34.29 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -19164,7 +19164,7 @@
 		)
 		(uuid "c2d8c5dc-11f9-41b4-ae80-3cf8821d0a33")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 323.7072 34.29 0)
+			(at 321.4091 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20328,7 +20328,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 137.16 129.54 180)
 		(fields_autoplaced yes)
@@ -20340,7 +20340,7 @@
 		)
 		(uuid "dd33a1cb-e12b-4df9-b6bb-645ff5ce19a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.6672 129.54 0)
+			(at 125.8291 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20424,7 +20424,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 236.22 20.32 0)
 		(fields_autoplaced yes)
@@ -20436,7 +20436,7 @@
 		)
 		(uuid "dffbad36-c57d-4247-bcd2-fe5aea9d9ae5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.7128 20.32 0)
+			(at 247.5509 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20880,19 +20880,19 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
-		(at 115.57 30.48 180)
+		(at 114.3 30.48 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "e878c0e4-cb63-4090-a726-7aa8abcf1d66")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.0772 30.48 0)
+			(at 114.3 19.1491 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20900,7 +20900,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -21384,7 +21384,7 @@
 			)
 		)
 	)
-	(global_label "3V3"
+	(global_label "3V3_OBC"
 		(shape input)
 		(at 124.46 46.99 180)
 		(fields_autoplaced yes)
@@ -21396,7 +21396,7 @@
 		)
 		(uuid "fa031168-56e9-4bb6-97b1-4637b9dad866")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.9672 46.99 0)
+			(at 113.1291 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22232,6 +22232,456 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_02x25_Odd_Even")
+		(at 370.84 147.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4266244a-6b13-4b1d-83e0-a4094f38c026")
+		(property "Reference" "J8"
+			(at 371.602 167.894 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_02x25_Odd_Even"
+			(at 381 170.18 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x25_P2.54mm_Vertical"
+			(at 370.84 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 370.84 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 370.84 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f75fde69-9078-41af-b774-23824d304ce8")
+		)
+		(pin "20"
+			(uuid "09943aa0-32de-4eec-82c5-f1a6d09e5ce0")
+		)
+		(pin "17"
+			(uuid "c74b0425-3d42-4ac1-872a-dfc97a806faa")
+		)
+		(pin "2"
+			(uuid "3a639a4d-6ea8-48bf-b18a-53e51615e894")
+		)
+		(pin "4"
+			(uuid "f7cdf837-6a4e-4cfb-9d5f-f68d35df1c3f")
+		)
+		(pin "14"
+			(uuid "ad5722a2-a80b-41ce-8e4b-2d282e4756f7")
+		)
+		(pin "7"
+			(uuid "840f544e-e4f2-4625-8c54-257a81c0d82a")
+		)
+		(pin "22"
+			(uuid "6e876fc1-ad57-4bcb-a63a-06ce448984f1")
+		)
+		(pin "12"
+			(uuid "58df5084-4186-4c10-922f-e29419499948")
+		)
+		(pin "10"
+			(uuid "d11ca3c2-bf51-410d-9727-2a3d1c9ffae7")
+		)
+		(pin "19"
+			(uuid "23aeb93d-6565-4acc-93af-1d400c566cf0")
+		)
+		(pin "6"
+			(uuid "b64e8857-6870-4cda-9573-ed6e64969261")
+		)
+		(pin "15"
+			(uuid "98143e55-79f2-4f51-af74-eca091edc2af")
+		)
+		(pin "3"
+			(uuid "0a32fce3-9191-4a8e-ac4f-fe0512f6a9c8")
+		)
+		(pin "5"
+			(uuid "1885d6cf-e62b-4049-8c33-1ee8f2c8d868")
+		)
+		(pin "18"
+			(uuid "f591c0ad-618c-4483-8159-7bc91a3fd97f")
+		)
+		(pin "11"
+			(uuid "751d6e73-0e0f-4b10-9847-f967f92d2bfb")
+		)
+		(pin "9"
+			(uuid "70b75406-9046-4f87-8789-4ab09679a862")
+		)
+		(pin "21"
+			(uuid "1dc6cbb5-ba3e-4a78-8234-33c61c938757")
+		)
+		(pin "13"
+			(uuid "ffdf1828-020b-496a-b77d-567f1fc326e0")
+		)
+		(pin "16"
+			(uuid "dc0a3b78-3070-49ce-a55d-e64e817b933b")
+		)
+		(pin "8"
+			(uuid "78df0487-4931-410a-8dd3-62613b6ca7e4")
+		)
+		(pin "34"
+			(uuid "866f9a54-fec6-4ff1-8b87-334781f8d910")
+		)
+		(pin "31"
+			(uuid "067bc6d5-7ba2-42ea-8988-97851b48c11f")
+		)
+		(pin "36"
+			(uuid "e6001657-eb02-4da6-92ca-f725a59fb1e3")
+		)
+		(pin "41"
+			(uuid "e052414c-0134-4fbd-91f8-392d27591b2c")
+		)
+		(pin "29"
+			(uuid "5a74d725-9b19-4970-b6bf-0b251e705db0")
+		)
+		(pin "26"
+			(uuid "f3ed22ed-80f9-4892-9658-51592a317df3")
+		)
+		(pin "43"
+			(uuid "2170e9f1-c3a5-43ca-8d9f-ba19cd871c89")
+		)
+		(pin "42"
+			(uuid "f17ec31f-149a-4315-9578-7570d197a105")
+		)
+		(pin "30"
+			(uuid "be5eef1b-929d-4c65-96ed-15c150ae5a3a")
+		)
+		(pin "25"
+			(uuid "da983c50-5788-4cfd-892d-59c741cff265")
+		)
+		(pin "39"
+			(uuid "230a8e82-0d20-411d-ab7b-2145e8abcc65")
+		)
+		(pin "28"
+			(uuid "a12446ed-ca57-41a0-991e-50931e166744")
+		)
+		(pin "27"
+			(uuid "a3308834-a646-4f73-a85d-b9ea0f37a9b3")
+		)
+		(pin "38"
+			(uuid "a1bd04df-3499-457f-8081-1647f301cdd7")
+		)
+		(pin "33"
+			(uuid "e01e2a93-c269-4914-929a-5903bcc1830f")
+		)
+		(pin "24"
+			(uuid "19a83a1b-54eb-4f67-8089-8d81047424d9")
+		)
+		(pin "35"
+			(uuid "6014aa75-00f1-42f1-8f6a-991e32f587c7")
+		)
+		(pin "23"
+			(uuid "4667399b-7002-4de6-b2ca-457fe747451e")
+		)
+		(pin "40"
+			(uuid "86f805e9-a387-4853-a6e0-a3db8a23c482")
+		)
+		(pin "37"
+			(uuid "e27f544c-01f7-414f-8912-219f14a91743")
+		)
+		(pin "32"
+			(uuid "47eebf84-c28f-4089-9eda-bf21f54e2681")
+		)
+		(pin "49"
+			(uuid "c8463cbc-8886-4e9c-a825-ef4f31969839")
+		)
+		(pin "48"
+			(uuid "c7084bd0-0a79-4855-bfde-f7c0dec2563f")
+		)
+		(pin "47"
+			(uuid "6b1f511b-87ec-458a-bcd3-5ccf3387ca26")
+		)
+		(pin "50"
+			(uuid "efb86d8f-4922-4de7-bb64-4982e74efcbf")
+		)
+		(pin "44"
+			(uuid "9a8f5446-300f-4858-aad6-c54cb2b5aed5")
+		)
+		(pin "45"
+			(uuid "57d048fe-9a86-4a3c-8a74-c666621aac36")
+		)
+		(pin "46"
+			(uuid "2889236a-83e3-4b93-82bc-61a8a11dad63")
+		)
+		(instances
+			(project "Astra1"
+				(path "/2b15a8ca-ea6b-466b-815f-60af99cbac8d"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x25_Odd_Even")
+		(at 298.45 96.52 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56e0effe-34fe-432c-b5c7-3e9dff0ae4b4")
+		(property "Reference" "J5"
+			(at 299.212 117.094 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_02x25_Odd_Even"
+			(at 308.61 119.38 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x25_P2.54mm_Vertical"
+			(at 298.45 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 298.45 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d3b1593-8a5f-4a6d-b695-047dc46fec75")
+		)
+		(pin "20"
+			(uuid "6e6d61a5-351d-42bb-8a8c-0d855b53ce39")
+		)
+		(pin "17"
+			(uuid "d15ea401-6a02-4189-90d3-eb32a0573dab")
+		)
+		(pin "2"
+			(uuid "6fbddc82-f13e-4a02-804a-13e80a557033")
+		)
+		(pin "4"
+			(uuid "69b23559-9eaf-40a4-9c34-2cd9dbb73782")
+		)
+		(pin "14"
+			(uuid "af792b51-9b38-4cfb-9912-863dab1da7c8")
+		)
+		(pin "7"
+			(uuid "5917b37e-8496-496a-a24f-bbe325b87921")
+		)
+		(pin "22"
+			(uuid "00f2edcb-381b-4576-9047-94bbaf5cb04f")
+		)
+		(pin "12"
+			(uuid "119acba3-f117-4ea2-93a5-99f63805d191")
+		)
+		(pin "10"
+			(uuid "e7cfba46-88c9-4652-a89b-4a508b5f2cac")
+		)
+		(pin "19"
+			(uuid "3d80d09b-eb41-46bb-b9d6-bb80bccf8183")
+		)
+		(pin "6"
+			(uuid "d2a23685-b180-4f78-8e70-dda78ed6f870")
+		)
+		(pin "15"
+			(uuid "6000e081-c0c9-4783-9c58-dfd1dc868959")
+		)
+		(pin "3"
+			(uuid "e092950a-5509-4e8d-9a31-b40930db9fa5")
+		)
+		(pin "5"
+			(uuid "dbd9cb0e-6f95-428a-9cbd-c80386cc9b2e")
+		)
+		(pin "18"
+			(uuid "0f6fbe0e-9f70-42e0-8927-3a463e9b08fe")
+		)
+		(pin "11"
+			(uuid "71e6153a-b754-478d-8086-3934ffb5ee86")
+		)
+		(pin "9"
+			(uuid "fceb1ca1-c387-438f-ab36-9abbba4e83ae")
+		)
+		(pin "21"
+			(uuid "38cb7d76-ceef-4d78-b930-74d9cb920765")
+		)
+		(pin "13"
+			(uuid "399af1a0-d468-4475-b700-df44012499b1")
+		)
+		(pin "16"
+			(uuid "0819977f-a7ab-464f-bc58-7e353ef1884c")
+		)
+		(pin "8"
+			(uuid "b99cc671-5176-4e16-92c2-f12e32c3350d")
+		)
+		(pin "34"
+			(uuid "252c57bb-40ff-4d89-bba8-c08326410ac6")
+		)
+		(pin "31"
+			(uuid "1b18f5f4-4f14-4092-b5b4-fff2a1d5663f")
+		)
+		(pin "36"
+			(uuid "3ec81406-42a5-461c-827c-af11a59b14f7")
+		)
+		(pin "41"
+			(uuid "45dbb8ba-818c-44f3-aea9-c4379993c69b")
+		)
+		(pin "29"
+			(uuid "cdae447f-59a4-4fed-a765-938f3c518fd0")
+		)
+		(pin "26"
+			(uuid "a117d204-b850-4c6a-992d-f00d56b27037")
+		)
+		(pin "43"
+			(uuid "88372318-c582-4cfc-8fdf-ef4dc15945b0")
+		)
+		(pin "42"
+			(uuid "707189b8-4711-4dce-8061-02751bf14906")
+		)
+		(pin "30"
+			(uuid "0d37f317-599c-46c5-b84e-98b312c8a4a9")
+		)
+		(pin "25"
+			(uuid "0c358d17-c371-4acf-8622-2d636dea58c3")
+		)
+		(pin "39"
+			(uuid "dc76f7db-d4fa-475f-bc0c-5c771b716518")
+		)
+		(pin "28"
+			(uuid "bfe7e68d-06a5-4fbd-a635-c6b4fff85423")
+		)
+		(pin "27"
+			(uuid "892e0b4e-940b-4dda-b6fc-2ef3649efe28")
+		)
+		(pin "38"
+			(uuid "413d819e-46aa-4d69-8046-92fc490aa4f4")
+		)
+		(pin "33"
+			(uuid "74802886-a08c-462b-8fd7-b4d4d5e28063")
+		)
+		(pin "24"
+			(uuid "a106888f-abbd-452d-b840-71a9405a067c")
+		)
+		(pin "35"
+			(uuid "1b6a860d-cf13-4faf-a8a3-b2bff75e6dea")
+		)
+		(pin "23"
+			(uuid "71dad668-1c27-471a-8f4f-ba16a7dc114a")
+		)
+		(pin "40"
+			(uuid "9bb280d1-5fe4-4cb0-9171-39609e87d3b7")
+		)
+		(pin "37"
+			(uuid "2620e0de-02f2-4917-8c60-2c85b1c16f99")
+		)
+		(pin "32"
+			(uuid "7f9cc310-5f24-44c9-85f7-0f0c0a7aacaa")
+		)
+		(pin "49"
+			(uuid "bdfaaa14-0807-477c-98f3-ce79307200cc")
+		)
+		(pin "48"
+			(uuid "6f7fcb5a-8211-4d41-8caa-1900238cd827")
+		)
+		(pin "47"
+			(uuid "32f6e77e-9020-4e0b-af93-6b99e370060e")
+		)
+		(pin "50"
+			(uuid "f2930f05-ac7a-4521-9ecd-49e60b06d003")
+		)
+		(pin "44"
+			(uuid "1e123b2a-0a50-43f1-b4aa-ed07b08acc9a")
+		)
+		(pin "45"
+			(uuid "eca8c2ea-98c4-483e-a363-44d2c9fed092")
+		)
+		(pin "46"
+			(uuid "321647aa-b134-4921-ab72-06c146cb532d")
+		)
+		(instances
+			(project "Astra1"
+				(path "/2b15a8ca-ea6b-466b-815f-60af99cbac8d"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 38.1 52.07 0)
 		(unit 1)
@@ -22391,7 +22841,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x25_Counter_Clockwise")
+		(lib_id "Connector_Generic:Conn_02x25_Odd_Even")
 		(at 370.84 96.52 90)
 		(unit 1)
 		(body_style 1)
@@ -22400,9 +22850,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "617ffc92-9a24-4c9c-88a3-f22f87dcec88")
-		(property "Reference" "J7"
-			(at 372.364 117.856 90)
+		(uuid "613aa323-c98d-462e-baa4-c7aaed392734")
+		(property "Reference" "J6"
+			(at 371.602 117.094 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22412,8 +22862,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_02x25_Counter_Clockwise"
-			(at 385.826 120.142 90)
+		(property "Value" "Conn_02x25_Odd_Even"
+			(at 381 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22445,7 +22895,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x25, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 370.84 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -22456,160 +22906,160 @@
 				)
 			)
 		)
-		(pin "4"
-			(uuid "7fd7f9eb-7699-4c88-af21-58af1cc0e3bd")
-		)
-		(pin "2"
-			(uuid "e30ba70e-7b72-4272-9aa7-80eb1e72e283")
-		)
 		(pin "1"
-			(uuid "ece1c1bb-39e5-496e-9cca-3a69874462ed")
-		)
-		(pin "5"
-			(uuid "ffc97b04-d0f5-4c9c-82d4-6fbf4417e8b4")
-		)
-		(pin "6"
-			(uuid "7b37484e-cca2-4d0e-af71-e21928fa1d7c")
-		)
-		(pin "3"
-			(uuid "751916c3-cd6b-4353-852f-1a21e1c782cd")
-		)
-		(pin "15"
-			(uuid "b9b382cc-4082-4818-acc8-0d310b057b3e")
-		)
-		(pin "17"
-			(uuid "e75a630f-58c6-4f1e-a6bd-11056f426ec4")
-		)
-		(pin "10"
-			(uuid "499f4afd-f44f-4328-8cdc-33d5943c65b6")
-		)
-		(pin "11"
-			(uuid "bdb11e0f-e23a-4405-931b-810c2f79c82d")
-		)
-		(pin "25"
-			(uuid "aa783c5e-d251-42c9-a877-d3dfcb536e09")
-		)
-		(pin "13"
-			(uuid "00fe5113-ec6f-4fdb-b56e-e53e07cb8525")
-		)
-		(pin "16"
-			(uuid "68ff2daa-e056-4813-a4d1-c0c8294b07f5")
-		)
-		(pin "24"
-			(uuid "2e08b5ca-8e72-45cc-80b7-70db6934d495")
-		)
-		(pin "23"
-			(uuid "cfe6d1e9-d723-417d-a21c-8397e461ee0b")
+			(uuid "3b57d86b-80a9-42f5-99c1-899785089e51")
 		)
 		(pin "20"
-			(uuid "34706ebe-6f92-4330-9f23-2ef27fb7a19f")
+			(uuid "f12872cd-e36f-492f-8b79-7e2226015b44")
 		)
-		(pin "8"
-			(uuid "42d2c3b9-e399-4932-88c8-fbb52d02d470")
+		(pin "17"
+			(uuid "16c4c6bf-efe5-4c5c-b0ff-54b72aa1379d")
+		)
+		(pin "2"
+			(uuid "b8f81c98-1b5e-4284-b3d8-2933936a6314")
+		)
+		(pin "4"
+			(uuid "f8c3bb7c-7763-4387-bf1f-a3729bc4d4ad")
 		)
 		(pin "14"
-			(uuid "c3323e84-c928-4cac-95f6-86a35441d760")
-		)
-		(pin "12"
-			(uuid "f5258934-b087-4401-80f4-966b4b95345a")
-		)
-		(pin "18"
-			(uuid "81f8ba69-f33e-4577-9de9-acaf7efd961d")
-		)
-		(pin "9"
-			(uuid "89f901f1-e6f0-4f42-93b5-16fa8aaf9a74")
+			(uuid "d224ae40-10ee-4a03-b632-4590d333f7ab")
 		)
 		(pin "7"
-			(uuid "ab10e8c1-5816-4882-9f8a-5ea98e738182")
-		)
-		(pin "26"
-			(uuid "fb432c25-3460-4a62-89c6-812c54e56d2e")
-		)
-		(pin "19"
-			(uuid "c22761fd-28d7-4532-b6c9-353981609347")
+			(uuid "22f490ad-e286-4088-a30d-d7befdcfc4f7")
 		)
 		(pin "22"
-			(uuid "d1201fdc-a8ef-45d2-8654-024673947245")
+			(uuid "3ac7510f-ae0f-4dec-83c2-9a6dc36dd36c")
+		)
+		(pin "12"
+			(uuid "dc38a4b7-fb02-4dd0-9a4b-15bdc77f44d6")
+		)
+		(pin "10"
+			(uuid "73b6a505-8e75-4692-972d-2b06657d9658")
+		)
+		(pin "19"
+			(uuid "6799a40e-6271-48dc-a719-292a3c0d9423")
+		)
+		(pin "6"
+			(uuid "814d6c56-3cd4-47f4-901a-794dab422e9a")
+		)
+		(pin "15"
+			(uuid "189ebd25-3065-4d75-9aae-99f1b8911dba")
+		)
+		(pin "3"
+			(uuid "e87786bf-4ccb-486b-aa31-0b8f93f1ff20")
+		)
+		(pin "5"
+			(uuid "fb06de97-df5c-44ab-94d7-d5a5dd15da49")
+		)
+		(pin "18"
+			(uuid "e0cb8cea-c953-4073-8ff9-b7fb708925ce")
+		)
+		(pin "11"
+			(uuid "eb009ee5-7acf-4d64-af5a-5c9d093d98bb")
+		)
+		(pin "9"
+			(uuid "d0fe654e-3014-4d60-b7ba-388710e1672a")
 		)
 		(pin "21"
-			(uuid "a9fae289-bdf9-46fe-91e8-bdde92c92da5")
+			(uuid "fcffecaa-66bc-486a-8745-cd4f43c214d9")
 		)
-		(pin "27"
-			(uuid "7e9927bd-8745-4710-ae14-069230529d91")
+		(pin "13"
+			(uuid "5331de73-db36-4751-9b71-fc0bc5ddc3cb")
 		)
-		(pin "47"
-			(uuid "ea3558a7-f42e-46de-95c6-18cc0860b71b")
+		(pin "16"
+			(uuid "60794626-57fe-45da-9208-c2bd6f8769c3")
 		)
-		(pin "39"
-			(uuid "266e3ffa-4be0-4ebb-9e8a-0c2afeeaed70")
-		)
-		(pin "50"
-			(uuid "11389ad5-364e-4d15-abd0-e6ecbfa6f883")
-		)
-		(pin "38"
-			(uuid "035b1602-7a36-4f2f-8102-a764a38b0217")
-		)
-		(pin "43"
-			(uuid "f8d08208-924f-47ce-b859-4c14628c1438")
-		)
-		(pin "35"
-			(uuid "f8c6c045-d7a8-47ba-a4d6-b9a4f4e3a536")
-		)
-		(pin "40"
-			(uuid "46c1c26e-cef5-4e36-b4ce-2f604614b571")
-		)
-		(pin "36"
-			(uuid "7bfff86d-ba4a-4e8d-9930-028f58efa4d4")
-		)
-		(pin "46"
-			(uuid "41b73f99-77ea-47c3-acd5-aef2b92b674f")
-		)
-		(pin "32"
-			(uuid "4bdff49f-799e-4eaa-8ea1-ba158dc1dcbe")
-		)
-		(pin "49"
-			(uuid "88645150-9cc4-427b-bdcf-0cec800a6ce9")
-		)
-		(pin "30"
-			(uuid "39fe9611-1d8c-4e07-a135-d3f1d1e31d14")
-		)
-		(pin "42"
-			(uuid "e4a253ca-9804-484c-98eb-c039d7943d1c")
-		)
-		(pin "33"
-			(uuid "00d2b2ed-322d-4c76-9c84-312cc5b72d45")
-		)
-		(pin "37"
-			(uuid "62781225-c259-445f-91d8-fb92385ba4ac")
-		)
-		(pin "44"
-			(uuid "9b6fbdda-8516-4e7a-bf6c-d1058b23e0b1")
-		)
-		(pin "29"
-			(uuid "77c48f73-9ac2-4f3c-9491-52d06e193777")
-		)
-		(pin "41"
-			(uuid "b0447414-4fc2-499b-8232-4f41e245217f")
-		)
-		(pin "31"
-			(uuid "230e82eb-e9f4-457e-9c3c-1768b5d617b5")
-		)
-		(pin "45"
-			(uuid "57f80e04-cc17-4f8f-a686-28cf30161f72")
+		(pin "8"
+			(uuid "3b7abc2e-e367-49ab-9b71-c1e57227c15f")
 		)
 		(pin "34"
-			(uuid "08b538d8-4c92-4460-b987-7ef147a1da58")
+			(uuid "c2c318f5-01b8-4a42-a825-0354cfec3239")
+		)
+		(pin "31"
+			(uuid "08982f03-e3cc-47b6-ab18-76e8f74cb03f")
+		)
+		(pin "36"
+			(uuid "df8f49ae-971e-4eb4-898b-662bb06b8328")
+		)
+		(pin "41"
+			(uuid "1f83c6e5-3311-4c51-bb3f-94e90182c853")
+		)
+		(pin "29"
+			(uuid "405738c7-11eb-4af4-b3c2-e5f1865fef72")
+		)
+		(pin "26"
+			(uuid "02f9611c-7a2c-471e-abeb-cc213f954d28")
+		)
+		(pin "43"
+			(uuid "90f4de12-6504-4051-8cd5-2a4c156ddc27")
+		)
+		(pin "42"
+			(uuid "c6e54bf0-b4e1-4995-a70d-63e485e25c44")
+		)
+		(pin "30"
+			(uuid "91dedbd0-b6be-4a3e-8b8d-3d4aaef06c5d")
+		)
+		(pin "25"
+			(uuid "64b51013-3c7a-4ba1-a334-62fbcf7d66ad")
+		)
+		(pin "39"
+			(uuid "542bb379-be2c-4042-91b4-1bb67f7b811b")
 		)
 		(pin "28"
-			(uuid "a6fd3e31-eedf-4f15-833a-7b08a84d693c")
+			(uuid "6583e1bf-2ca5-4dc2-a7e7-61e7ad5179dc")
+		)
+		(pin "27"
+			(uuid "accc6901-5ec7-41b9-888f-c5a5ba5a39a2")
+		)
+		(pin "38"
+			(uuid "ddbcbd7b-3be5-42a0-895e-0b9d75db5654")
+		)
+		(pin "33"
+			(uuid "fb38ff2c-bb65-4815-8a63-590d886da104")
+		)
+		(pin "24"
+			(uuid "9fd133b7-e862-4ad8-91cb-b5f4d183f508")
+		)
+		(pin "35"
+			(uuid "0cee3e73-3a72-4dc0-bda7-dbc9ccbd4a9a")
+		)
+		(pin "23"
+			(uuid "4b0fd076-0443-40dc-b6a8-67f3157f4db3")
+		)
+		(pin "40"
+			(uuid "a69ac052-e17f-46f6-a206-caf511275a3e")
+		)
+		(pin "37"
+			(uuid "777b2941-6f70-499e-97bf-b5f1fa169c3c")
+		)
+		(pin "32"
+			(uuid "952e5a84-9003-41ee-bd38-4af6cc7c5293")
+		)
+		(pin "49"
+			(uuid "4b08e4c4-6a25-43eb-a79b-7a7aa33fafeb")
 		)
 		(pin "48"
-			(uuid "623ff5c4-7f16-4644-81c0-fa2776e62e70")
+			(uuid "1fbc9fcc-6a2f-4b07-895e-b7d05af9e929")
+		)
+		(pin "47"
+			(uuid "4e23d85f-493c-4970-a65b-f8987f4f311a")
+		)
+		(pin "50"
+			(uuid "2d99ccc3-1310-438d-b90b-4f2f8553afc3")
+		)
+		(pin "44"
+			(uuid "d9bbe6b4-657f-4fee-bf5d-16707feb4d16")
+		)
+		(pin "45"
+			(uuid "c5dcf8ba-5246-434c-80f8-6712a72075d4")
+		)
+		(pin "46"
+			(uuid "ac986a67-5fdf-4181-af87-c9e6af184aa7")
 		)
 		(instances
 			(project "Astra1"
 				(path "/2b15a8ca-ea6b-466b-815f-60af99cbac8d"
-					(reference "J7")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -24046,231 +24496,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x25_Counter_Clockwise")
-		(at 298.45 147.32 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "95bce64d-84b2-459c-9f99-ca63db1cb679")
-		(property "Reference" "J6"
-			(at 298.45 168.402 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_02x25_Counter_Clockwise"
-			(at 313.69 171.196 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x25_P2.54mm_Vertical"
-			(at 298.45 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 298.45 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, double row, 02x25, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 298.45 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "08c879ab-092c-4f6a-8486-8a71db740205")
-		)
-		(pin "2"
-			(uuid "da4feebe-56d2-4d5a-ba2b-0ad9076457b0")
-		)
-		(pin "1"
-			(uuid "8acd5326-8609-4890-a0c9-5a79d62031d4")
-		)
-		(pin "5"
-			(uuid "932976e9-6a0f-4b05-9348-c4d9e0325235")
-		)
-		(pin "6"
-			(uuid "50370998-b587-4b47-b106-ed47c859504e")
-		)
-		(pin "3"
-			(uuid "93fe7f56-5090-44d3-a72b-9eb82fbe5c9b")
-		)
-		(pin "15"
-			(uuid "b18c81ee-316a-487f-835d-ce4526b4f009")
-		)
-		(pin "17"
-			(uuid "5063e488-c881-4d5f-9c29-a8a6cd1d7557")
-		)
-		(pin "10"
-			(uuid "a98cf46a-a36f-4707-a34c-9c3648097d23")
-		)
-		(pin "11"
-			(uuid "d83ef79a-5f11-4198-aed2-bab760cc7699")
-		)
-		(pin "25"
-			(uuid "9702f825-9e3a-4d22-a043-f67834bd8c43")
-		)
-		(pin "13"
-			(uuid "4822745e-3a00-46cf-a520-fa57c2205077")
-		)
-		(pin "16"
-			(uuid "353c8eea-5670-4ee3-bb4b-f3719f582a8b")
-		)
-		(pin "24"
-			(uuid "4f37dfcb-faea-492b-b0bc-a75b60d158a4")
-		)
-		(pin "23"
-			(uuid "3f6c923c-fff4-4d01-a922-b423ca5218e3")
-		)
-		(pin "20"
-			(uuid "2eb2382a-04cf-42da-8492-8aeec7116c9f")
-		)
-		(pin "8"
-			(uuid "d0475cbf-30e2-4861-aafd-1bda77301514")
-		)
-		(pin "14"
-			(uuid "98e80a2b-1712-4a8a-8792-87534583836d")
-		)
-		(pin "12"
-			(uuid "308c641e-c682-46df-97d8-e54b6d3374d1")
-		)
-		(pin "18"
-			(uuid "0a79efe2-d8ca-4dc5-9454-ce8375a4855c")
-		)
-		(pin "9"
-			(uuid "5d42e136-dc28-40bc-a170-3fac235f7dcb")
-		)
-		(pin "7"
-			(uuid "55058193-3d05-4230-a79a-c3eab17b0794")
-		)
-		(pin "26"
-			(uuid "d9c73b6a-7a78-4fdc-8a92-6053a490f791")
-		)
-		(pin "19"
-			(uuid "a88cbfbb-6866-494c-9eb9-40c8894e9e42")
-		)
-		(pin "22"
-			(uuid "de398984-6772-483f-ac9a-6a0ed95add2c")
-		)
-		(pin "21"
-			(uuid "a364e723-fa2e-4b5d-a336-ac70a76da668")
-		)
-		(pin "27"
-			(uuid "d8df3bbf-3761-46b1-a0f9-d981a3fdf318")
-		)
-		(pin "47"
-			(uuid "a512837d-6a90-45ca-877d-f372eb78fbc0")
-		)
-		(pin "39"
-			(uuid "a1cfff0c-7d9e-4316-8c6f-99bff93f9d38")
-		)
-		(pin "50"
-			(uuid "2832e493-d76e-4e26-9eba-a3aec4d22ad0")
-		)
-		(pin "38"
-			(uuid "ecf2e097-6167-4ab9-8c87-ba031a3cb4ac")
-		)
-		(pin "43"
-			(uuid "1df96335-d94a-4176-bf8c-1565f920cfb7")
-		)
-		(pin "35"
-			(uuid "28144bde-6c34-4893-9fc4-c5443c6741a5")
-		)
-		(pin "40"
-			(uuid "3509433f-d344-4b06-9418-8f269888d93a")
-		)
-		(pin "36"
-			(uuid "2321ef4c-99bb-43fb-9822-3e57250c4c36")
-		)
-		(pin "46"
-			(uuid "379e1ca6-1bdb-4591-9ebb-4f85ff377495")
-		)
-		(pin "32"
-			(uuid "913507bd-90f4-4283-98ee-84f68046de3a")
-		)
-		(pin "49"
-			(uuid "cd44314b-3d2e-465d-8f26-978c94038aba")
-		)
-		(pin "30"
-			(uuid "ca80748b-29bd-412a-8753-042c8b7e7b1b")
-		)
-		(pin "42"
-			(uuid "5569b14f-a2ca-4621-85ae-5af6245da509")
-		)
-		(pin "33"
-			(uuid "5c0326b5-b5e9-4b8a-aa6b-22acb57d1331")
-		)
-		(pin "37"
-			(uuid "fae02018-2441-42f5-8efd-e2f60180db04")
-		)
-		(pin "44"
-			(uuid "f749ee5f-b7a8-4c7e-85b0-017d4b91d923")
-		)
-		(pin "29"
-			(uuid "f0bffca4-12c6-4bc4-805f-0c6813a39d43")
-		)
-		(pin "41"
-			(uuid "cd13b038-9ae0-4fd9-8e57-d455aeb4bb67")
-		)
-		(pin "31"
-			(uuid "b4e15f91-0334-46e6-ab3c-5cc42248051c")
-		)
-		(pin "45"
-			(uuid "c791c862-0902-45f2-82c2-4b851e8ee4e9")
-		)
-		(pin "34"
-			(uuid "5270449b-e661-4acd-88c2-1a94419e4650")
-		)
-		(pin "28"
-			(uuid "61a0f8d3-ec1d-4c8f-b6e6-3e96f4a5c3fa")
-		)
-		(pin "48"
-			(uuid "dc2ddc23-e112-4e7d-8cc2-62c668bac138")
-		)
-		(instances
-			(project "Astra1"
-				(path "/2b15a8ca-ea6b-466b-815f-60af99cbac8d"
-					(reference "J6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Crystal")
 		(at 35.56 99.06 90)
 		(unit 1)
@@ -24622,231 +24847,6 @@
 			(project "Astra1"
 				(path "/2b15a8ca-ea6b-466b-815f-60af99cbac8d"
 					(reference "BT1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_02x25_Counter_Clockwise")
-		(at 370.84 147.32 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9df894c5-1974-4a7b-a5ff-168baed7598d")
-		(property "Reference" "J8"
-			(at 370.84 168.402 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_02x25_Counter_Clockwise"
-			(at 386.08 171.196 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x25_P2.54mm_Vertical"
-			(at 370.84 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 370.84 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, double row, 02x25, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 370.84 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "6cc5beed-3edc-4392-82b5-b82e72026527")
-		)
-		(pin "2"
-			(uuid "a05565f8-09ff-40d6-8bee-cf9e54f1009a")
-		)
-		(pin "1"
-			(uuid "b56cc63d-9301-403f-8b54-f20360fd57b7")
-		)
-		(pin "5"
-			(uuid "c528d486-0083-478c-baf4-9d39657b91d7")
-		)
-		(pin "6"
-			(uuid "daf89443-b1da-42c9-a4ba-535df709a977")
-		)
-		(pin "3"
-			(uuid "85320f4a-c27f-4cc8-b36f-a4ba06b98c06")
-		)
-		(pin "15"
-			(uuid "09bc13f6-8839-4bf0-8d5f-8de24c546d0d")
-		)
-		(pin "17"
-			(uuid "6c1d9375-6842-4b59-875c-b0cd83b2bb75")
-		)
-		(pin "10"
-			(uuid "3895815f-13ac-4f3c-b86b-58e8a9c5f56e")
-		)
-		(pin "11"
-			(uuid "c2724737-4b65-4bfe-ac9b-930833bee608")
-		)
-		(pin "25"
-			(uuid "de7dc778-239b-4c26-ae95-1479951026f2")
-		)
-		(pin "13"
-			(uuid "d86b1316-59d7-437b-8bc7-3bf9f08be4a2")
-		)
-		(pin "16"
-			(uuid "9d68858d-6102-4c2d-9de5-2557cc49cf58")
-		)
-		(pin "24"
-			(uuid "176091ce-9541-43f1-b521-c5b9def9f362")
-		)
-		(pin "23"
-			(uuid "935fb45f-899a-4be6-bc17-13a7a4f4f59d")
-		)
-		(pin "20"
-			(uuid "67015692-2117-4f9c-ab6b-da6b643fe804")
-		)
-		(pin "8"
-			(uuid "8e01afdf-0b94-49af-b6d9-695513649ddc")
-		)
-		(pin "14"
-			(uuid "15d57a87-6851-410c-944a-e65d2c880b83")
-		)
-		(pin "12"
-			(uuid "c8b680da-5e01-4e67-aec4-fab58dd39622")
-		)
-		(pin "18"
-			(uuid "20c443ef-ed3a-4a07-919a-dc5a57bbc55c")
-		)
-		(pin "9"
-			(uuid "520e62b7-e970-4034-9b83-3010f564151f")
-		)
-		(pin "7"
-			(uuid "dcc5dc6c-60b4-4c67-9c6e-17f30a7d3b80")
-		)
-		(pin "26"
-			(uuid "da61fc31-6a1b-45e0-bba8-fd914aeb5b24")
-		)
-		(pin "19"
-			(uuid "ba5fe22e-dd72-4163-9f29-e6f3223a56e1")
-		)
-		(pin "22"
-			(uuid "7ae5d681-9949-45ab-a28e-4702a71a957c")
-		)
-		(pin "21"
-			(uuid "64446aa4-4b86-441c-b75d-d1a86e57bbff")
-		)
-		(pin "27"
-			(uuid "597b890d-3e86-4168-9890-371e4eefe740")
-		)
-		(pin "47"
-			(uuid "a733604d-9012-4d56-8e91-ab928dd81ea6")
-		)
-		(pin "39"
-			(uuid "776a06a6-8b2e-455a-8974-bf47f4e6f434")
-		)
-		(pin "50"
-			(uuid "4773d709-4c8f-4f9e-9035-4e70a5468401")
-		)
-		(pin "38"
-			(uuid "b0574e4c-ee07-41c5-a98e-e60b9e895282")
-		)
-		(pin "43"
-			(uuid "698d3d2b-2a07-4e0f-b0dd-794e8d0a5c42")
-		)
-		(pin "35"
-			(uuid "19e1e4ad-4595-4ccf-84aa-39b201b94b5b")
-		)
-		(pin "40"
-			(uuid "85c96245-da72-432c-b0c6-49466eaea4c3")
-		)
-		(pin "36"
-			(uuid "84efb81f-3b0b-49a0-a1cb-50f127c46df9")
-		)
-		(pin "46"
-			(uuid "9201037d-0384-4e39-9978-9d9fb1093bcb")
-		)
-		(pin "32"
-			(uuid "3df455fa-f447-4666-bf25-e8a52c60993b")
-		)
-		(pin "49"
-			(uuid "4abb96ae-8dfb-4ccd-b0af-a176eb2a6f22")
-		)
-		(pin "30"
-			(uuid "5f34a811-71b4-4f96-b16a-e3215991e605")
-		)
-		(pin "42"
-			(uuid "3cf2c9bb-a86f-481d-b2f1-5a81a1d28477")
-		)
-		(pin "33"
-			(uuid "6fc7cb39-c536-448c-9841-697c2d8d09d1")
-		)
-		(pin "37"
-			(uuid "ec0adeb5-338b-4d9c-b7f3-a128e4a64e9c")
-		)
-		(pin "44"
-			(uuid "2da9a92d-abdb-47e7-ad20-6001182bbed0")
-		)
-		(pin "29"
-			(uuid "0f22695c-b246-424f-9c54-2f38654fc5f6")
-		)
-		(pin "41"
-			(uuid "0814720a-ec33-434e-a2f9-464358b98a61")
-		)
-		(pin "31"
-			(uuid "a6c0eada-cbd3-49e7-86c8-a2dbb24bba44")
-		)
-		(pin "45"
-			(uuid "52f9e2c6-9cd4-4c6f-b8eb-9e9f50534235")
-		)
-		(pin "34"
-			(uuid "b9ca41b5-f501-49aa-87f5-f1b9354adf2c")
-		)
-		(pin "28"
-			(uuid "c196793b-1333-493b-9382-4d7e9292b9a7")
-		)
-		(pin "48"
-			(uuid "65598851-d347-4aeb-abf4-ec7c93dd2d8c")
-		)
-		(instances
-			(project "Astra1"
-				(path "/2b15a8ca-ea6b-466b-815f-60af99cbac8d"
-					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -25782,8 +25782,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_02x25_Counter_Clockwise")
-		(at 298.45 96.52 90)
+		(lib_id "Connector_Generic:Conn_02x25_Odd_Even")
+		(at 298.45 147.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25791,9 +25791,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "dc3b76e8-6ee3-4061-bb2f-ca89f85b623a")
-		(property "Reference" "J5"
-			(at 299.974 117.856 90)
+		(uuid "dc3fe0ea-67ff-4f57-914a-cc6b566edcfd")
+		(property "Reference" "J7"
+			(at 299.212 167.894 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25803,8 +25803,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_02x25_Counter_Clockwise"
-			(at 313.436 120.142 90)
+		(property "Value" "Conn_02x25_Odd_Even"
+			(at 308.61 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25815,7 +25815,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x25_P2.54mm_Vertical"
-			(at 298.45 96.52 0)
+			(at 298.45 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25826,7 +25826,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 298.45 96.52 0)
+			(at 298.45 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25836,8 +25836,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x25, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 298.45 96.52 0)
+		(property "Description" "Generic connector, double row, 02x25, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 298.45 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25846,161 +25846,161 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "4"
-			(uuid "7cfed9c4-0e27-46d9-88e0-35bd2b110657")
-		)
-		(pin "2"
-			(uuid "f2159601-b941-4fdf-b6af-d7539dd84d35")
 		)
 		(pin "1"
-			(uuid "134214f9-26de-42ae-b430-7272624d4f0d")
-		)
-		(pin "5"
-			(uuid "51071bae-8a1f-496b-9882-2bf76e97f288")
-		)
-		(pin "6"
-			(uuid "228e7675-bf65-479b-9f74-fc75302b262b")
-		)
-		(pin "3"
-			(uuid "a07efe40-deb9-4686-af33-f229207c8d59")
-		)
-		(pin "15"
-			(uuid "1eca10f8-6537-4f49-95f8-b86ff1ef4e8f")
-		)
-		(pin "17"
-			(uuid "f3292e34-288e-43d7-938f-4d8e14de53ac")
-		)
-		(pin "10"
-			(uuid "1c1f3489-bc56-4415-9ada-653b30518370")
-		)
-		(pin "11"
-			(uuid "71c96cb0-956c-4a60-a3e9-8855f1edf622")
-		)
-		(pin "25"
-			(uuid "014ea49f-eea3-4623-975e-0922ed7c4e65")
-		)
-		(pin "13"
-			(uuid "c2df3276-e8da-4392-9683-2a8e3a0ffaf6")
-		)
-		(pin "16"
-			(uuid "0ca8064a-8e8b-4a97-bf73-bd5c96baec98")
-		)
-		(pin "24"
-			(uuid "a02e00b4-62a1-4924-a917-fcce926caff2")
-		)
-		(pin "23"
-			(uuid "f584076e-e6cc-46ec-91f0-cf0338e378bf")
+			(uuid "5b2b38b8-7b53-44bd-af89-2264cfa3a02c")
 		)
 		(pin "20"
-			(uuid "002ab020-501d-435e-a6d0-8952c8fc65e3")
+			(uuid "820875bc-2e39-4991-b36a-ce6f1bf696b5")
 		)
-		(pin "8"
-			(uuid "ae3ad78f-da00-4646-918b-9ded7c68e5de")
+		(pin "17"
+			(uuid "acf98334-36cb-49e0-9d5f-349996f68d88")
+		)
+		(pin "2"
+			(uuid "3a621db1-df5a-4da3-8ec9-0a47d06ad5c0")
+		)
+		(pin "4"
+			(uuid "479d1b05-3b82-4703-a3de-c56277ba8b18")
 		)
 		(pin "14"
-			(uuid "cc986799-4606-4726-ae70-68b6baef881b")
-		)
-		(pin "12"
-			(uuid "06aff372-0657-4625-be50-0717f42d5fdf")
-		)
-		(pin "18"
-			(uuid "fe8eb10e-5175-473a-966b-b993887efdc7")
-		)
-		(pin "9"
-			(uuid "a4246121-1384-4f45-88c7-73561bc1bc0d")
+			(uuid "324f1ea9-73bd-43b5-ab67-b2db2a2617cd")
 		)
 		(pin "7"
-			(uuid "cc1a6576-ac4e-46d9-bacb-dff77f38cbe4")
-		)
-		(pin "26"
-			(uuid "902c8768-ffc1-476b-bc3e-87f8e9c343d1")
-		)
-		(pin "19"
-			(uuid "65b48627-aae9-4ca8-ad93-a29fc62d8c5b")
+			(uuid "16c416fb-cfc8-4091-8879-b44481955383")
 		)
 		(pin "22"
-			(uuid "97e5c588-bea6-4ad5-9508-e5e0600d7e25")
+			(uuid "39bf012d-4e14-4ca5-9116-a261e97ba856")
+		)
+		(pin "12"
+			(uuid "fad8a5f8-980e-490c-8ef0-f71f0aff6844")
+		)
+		(pin "10"
+			(uuid "a541db13-104b-4cec-8c42-fa0dda7358a7")
+		)
+		(pin "19"
+			(uuid "8ec8dd42-d236-4d93-958d-a6a53afbc335")
+		)
+		(pin "6"
+			(uuid "4fab50f1-4099-4bac-a85b-1d95c1f3f28c")
+		)
+		(pin "15"
+			(uuid "0773c4fd-3447-4f91-a9da-87d3d0030b01")
+		)
+		(pin "3"
+			(uuid "5ba1a1c6-3142-47ca-9bf9-26b35b141eea")
+		)
+		(pin "5"
+			(uuid "01cfb920-73d5-459e-845c-95e703960faa")
+		)
+		(pin "18"
+			(uuid "3a42825e-c8e2-44e2-83a6-8fb7e5b19629")
+		)
+		(pin "11"
+			(uuid "b345bf0a-622a-4a03-9e47-4d355de060e6")
+		)
+		(pin "9"
+			(uuid "8dac4551-6b0d-4069-81bd-f3be0063125c")
 		)
 		(pin "21"
-			(uuid "d0892c6a-476a-4adf-ab89-66c4afde4458")
+			(uuid "119a8fca-3cb5-4b4e-b71a-72a215412d8d")
 		)
-		(pin "27"
-			(uuid "e986e66a-5d92-4e4a-a7bb-d855c3bcf636")
+		(pin "13"
+			(uuid "de9ca2ea-ee09-4371-9e61-6398f593d37a")
 		)
-		(pin "47"
-			(uuid "2b378ff2-9baa-4faa-82d1-50b58082b14f")
+		(pin "16"
+			(uuid "36974c6a-bb85-4b9b-ae27-d4099186110a")
 		)
-		(pin "39"
-			(uuid "36ab3b7e-bcfa-42ec-9e07-0d491c7b7531")
-		)
-		(pin "50"
-			(uuid "b8ef34af-54fe-478c-9c0f-3ec081a59076")
-		)
-		(pin "38"
-			(uuid "ed38afcb-9237-4f7d-916e-6696ae02eae2")
-		)
-		(pin "43"
-			(uuid "11969730-f598-43a9-a2da-15382f70adf9")
-		)
-		(pin "35"
-			(uuid "26b76554-e520-47be-a2d2-f15d59d5d1bc")
-		)
-		(pin "40"
-			(uuid "4dd3e658-64fe-44ef-bf54-f36f410e2b04")
-		)
-		(pin "36"
-			(uuid "02417744-f306-4742-b7bc-a619bcac41df")
-		)
-		(pin "46"
-			(uuid "dfe3ec21-55c6-42bf-b4cf-d4b2f1a0f94c")
-		)
-		(pin "32"
-			(uuid "4878da17-d2f9-4562-8661-036d8b068619")
-		)
-		(pin "49"
-			(uuid "947f9d42-bb09-48fa-adc3-4aaadc384135")
-		)
-		(pin "30"
-			(uuid "b41d05ef-f0e8-4664-ac39-dcb684af613c")
-		)
-		(pin "42"
-			(uuid "4158b0e1-f219-42b1-8558-581b768c4908")
-		)
-		(pin "33"
-			(uuid "0815c659-b2c9-46af-a057-289e730c6496")
-		)
-		(pin "37"
-			(uuid "a6bf4de9-7d7b-43b5-8a06-d2a302752b57")
-		)
-		(pin "44"
-			(uuid "8b1d2b65-6112-4b8c-a851-3b28dd5f6837")
-		)
-		(pin "29"
-			(uuid "8a8a189b-819d-48c7-85c7-8469d77d9cb7")
-		)
-		(pin "41"
-			(uuid "5d0194ea-de28-4b46-9b23-7cb2cc23489c")
-		)
-		(pin "31"
-			(uuid "58faddfe-e5e3-44ad-9043-e40bdbee51e8")
-		)
-		(pin "45"
-			(uuid "97b0bccc-670d-43a6-9ef9-ead0fbbe8f7b")
+		(pin "8"
+			(uuid "d5061c7c-761e-4c9c-b9a5-afdf6551936c")
 		)
 		(pin "34"
-			(uuid "acd538a8-10b0-4eb2-8026-bbff7546d54d")
+			(uuid "67990516-1458-4578-9785-f26db0704cd1")
+		)
+		(pin "31"
+			(uuid "62a5194c-9db1-4b5d-b8ac-67276388211b")
+		)
+		(pin "36"
+			(uuid "38610f36-c417-4ec0-ad26-846897b62ec8")
+		)
+		(pin "41"
+			(uuid "143a570e-083e-4f0d-bb4c-6c1455de37c8")
+		)
+		(pin "29"
+			(uuid "dc3b2059-662d-489e-a66a-9b38d2817cdd")
+		)
+		(pin "26"
+			(uuid "8673d7d3-b043-4893-a21f-1af5ea58df34")
+		)
+		(pin "43"
+			(uuid "7e9e110f-9cdb-4e08-99e3-5d58840afaa0")
+		)
+		(pin "42"
+			(uuid "8620649a-0bf3-4763-97c1-d0fdf4dd0b82")
+		)
+		(pin "30"
+			(uuid "8a31c6f7-c552-49b8-9f38-d57412aa5921")
+		)
+		(pin "25"
+			(uuid "d220fa56-c417-41b0-ad7a-56d5fd07fa80")
+		)
+		(pin "39"
+			(uuid "8e6df6a7-b875-4466-8741-db7643847792")
 		)
 		(pin "28"
-			(uuid "a2f20dce-97fc-4694-98b6-7303b8d237a3")
+			(uuid "b3a16289-f19a-48b4-98e2-984de39488b9")
+		)
+		(pin "27"
+			(uuid "2f20fef2-4864-45ab-885b-cf2c4e92b0c6")
+		)
+		(pin "38"
+			(uuid "02bd1f0a-c412-4060-a505-8b3888d6e9f7")
+		)
+		(pin "33"
+			(uuid "ae81921a-adeb-4b72-94f7-8d7c28dd6709")
+		)
+		(pin "24"
+			(uuid "95cfbf1d-2355-43ff-8a36-882438fbb198")
+		)
+		(pin "35"
+			(uuid "65d1509d-4c10-491b-8816-390f7336347b")
+		)
+		(pin "23"
+			(uuid "3cf36385-81e3-4cbc-8418-8906ffd30213")
+		)
+		(pin "40"
+			(uuid "cc666972-f920-41b8-ac65-b9f25c2130a4")
+		)
+		(pin "37"
+			(uuid "a76be7b7-2fbf-42ca-928f-aea90073989f")
+		)
+		(pin "32"
+			(uuid "bb5b3038-b636-443c-b384-50989816ee1e")
+		)
+		(pin "49"
+			(uuid "43dea7ee-2160-4fba-b52f-bf46b000025e")
 		)
 		(pin "48"
-			(uuid "5328ec70-eb5c-4722-8496-334b11e4931c")
+			(uuid "751ae563-7379-43b1-8c99-683b5bd50648")
+		)
+		(pin "47"
+			(uuid "92c91838-5718-48f1-9e90-c9616cb540ed")
+		)
+		(pin "50"
+			(uuid "7c0ae7c4-9108-4c36-8158-54ebf6746f85")
+		)
+		(pin "44"
+			(uuid "d85890af-74af-49d5-8a02-f8eab8f4d4fc")
+		)
+		(pin "45"
+			(uuid "2654cfd8-473b-4399-bb4b-4a4e23a5ac73")
+		)
+		(pin "46"
+			(uuid "b2bde231-9c29-4ac5-89eb-25afd8366fdc")
 		)
 		(instances
 			(project "Astra1"
 				(path "/2b15a8ca-ea6b-466b-815f-60af99cbac8d"
-					(reference "J5")
+					(reference "J7")
 					(unit 1)
 				)
 			)
