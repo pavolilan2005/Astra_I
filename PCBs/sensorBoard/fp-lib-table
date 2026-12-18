@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MPU_9250") (type "KiCad") (uri "C:/Users/pavol/Documents/KiCad/10.0/footprints/MPU_9250.pretty") (options "") (descr ""))
+	(lib (name "QMC5883P") (type "KiCad") (uri "C:/Users/pavol/Documents/KiCad/10.0/footprints/QMC5883P.pretty") (options "") (descr ""))
+	(lib (name "VEML7700") (type "KiCad") (uri "C:/Users/pavol/Documents/KiCad/10.0/footprints/VEML7700.pretty") (options "") (descr ""))
+)

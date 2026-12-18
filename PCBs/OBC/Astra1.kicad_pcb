@@ -20173,9 +20173,9 @@
 		)
 	)
 	(gr_text "5V"
-		(at 93.05 102.275 0)
+		(at 93.15 109.275 0)
 		(layer "F.SilkS")
-		(uuid "b90e77d0-0948-46d0-b591-94e5d14cfa41")
+		(uuid "20ca8ac5-bdb7-4984-9efd-2e36b69f8486")
 		(effects
 			(font
 				(size 0.6 0.6)
@@ -20186,9 +20186,9 @@
 		)
 	)
 	(gr_text "5V"
-		(at 93.15 109.275 0)
+		(at 93.3 102.25 0)
 		(layer "F.SilkS")
-		(uuid "20ca8ac5-bdb7-4984-9efd-2e36b69f8486")
+		(uuid "b90e77d0-0948-46d0-b591-94e5d14cfa41")
 		(effects
 			(font
 				(size 0.6 0.6)
@@ -21368,8 +21368,8 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "3V3"
-		(at 29.8 93.1 270)
+	(gr_text "5V"
+		(at 29.8 93.45 270)
 		(layer "F.SilkS")
 		(uuid "0e692807-d347-42bf-8c76-200399c1b54d")
 		(effects
