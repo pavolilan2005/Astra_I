@@ -544,7 +544,7 @@
       "netlist": "",
       "plot": "../../gerbers/sensorBoard_V1/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../modelos3D/PCBs3D/sensorBoard.stl",
       "vrml": ""
     },
     "page_layout_descr_file": ""

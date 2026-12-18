@@ -552,7 +552,7 @@
       "plot": "../../Gerbers/OBC/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../modelos3D/PCBs3D/OBC_V1.stl",
       "svg": "",
       "vrml": ""
     },
